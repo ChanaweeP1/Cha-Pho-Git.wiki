@@ -166,3 +166,20 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 https://scratch.mit.edu/projects/886778459/
 
 https://turbowarp.org/886778459
+
+## Machine Learning in Games
+
+เนื่องจากเกมของพวกเรามีความซับซ้อนสูงมากๆ พวกเราจึงใช้เกมอื่นในการทดสอบและใช้ Machine Learning ในการเล่นเกมแทน
+
+https://drive.google.com/drive/folders/1yklAE_BTZI9TIaDktDzAC1eCDFVBot3m?usp=drive_link
+
+โดยการเล่นจะใช้การทำท่ามือดังนี้
+
+### UP
+แบมือ
+### DOWN
+กำมือ
+### LEFT
+กดไลค์
+### RIGHT
+กดไลค์แบบคว้ำลง
