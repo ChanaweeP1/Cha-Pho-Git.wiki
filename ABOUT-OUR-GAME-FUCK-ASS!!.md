@@ -5,7 +5,7 @@
 
 ## Members
 
-![](https://cdn.discordapp.com/attachments/648868177987502093/1156487663927443476/IMG_0732.png?ex=65152691&is=6513d511&hm=12fba51bb5044550cc08ee0202782a173451e416f01a2328976c43d62bfced58&)
+![IMG_0732](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/5c7b2c75-c9ca-4e17-9f45-88948417ee95)
 
 **นายชนวีร์ ปินทะยา 660610744 CPE 66** Main-Manager & Sub-Tester
 
