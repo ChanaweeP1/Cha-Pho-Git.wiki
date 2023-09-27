@@ -160,3 +160,9 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 
 ### **Damage Boost Card**
 เป็นเอฟเฟคที่ทำให้ผู้เก็บทำดาเมจเพิ่มขึ้นเป็น 2 เท่าเป็นเวลา 5 วินาที
+
+## Play Game
+
+https://scratch.mit.edu/projects/886778459/
+
+https://turbowarp.org/886778459
