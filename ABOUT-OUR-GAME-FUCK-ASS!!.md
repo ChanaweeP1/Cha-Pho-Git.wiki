@@ -129,7 +129,7 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 
 เป็นการ์ดที่มีความสามารถในการทำให้ Rogue เป็นอมตะเป็นระยะเวลา 5 วินาที
 
-### Gun 🔫
+### Gun
 
 ![its_a_gun_2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/f290dabd-8ec2-42eb-a262-421a99582900)
 
