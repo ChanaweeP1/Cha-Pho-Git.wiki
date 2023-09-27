@@ -59,8 +59,41 @@ Rouge เป็นคลาสที่มีความโดดเด่น�
 ### Wizard
 **Freeze Card**
 
-![freeze (1)](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/fe7ecc4b-7ce6-4842-8405-315801007c27)
-
 ![Ice_spell_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/b12c85cc-f004-4870-9aaa-0b5f2e9796df)
 
+![freeze (1)](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/fe7ecc4b-7ce6-4842-8405-315801007c27)
+
 เป็นการ์ดที่มีความสามารถในการแช่แข็งศัตรูไม่ให้เคลื่อนที่ได้เป็นเวลา 4 วินาที
+
+**Fire Card**
+
+![Fire_spell_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/3734702c-74aa-422c-96b2-9c7036e4558b)
+
+![fire](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/9a019019-5058-4b4a-95ab-501a30510856)
+
+เป็นการ์ดที่มีความสามารถในการร่ายเวทไฟใส่ศัตรู หากโดนจะทำดาเมจเผาไหม้ต่อเนื่องใส่ศัตรู
+
+**Meteor Card**
+
+![Meteor_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/7af218a1-0305-4e2d-a590-1ca84614e60c)
+
+![meteor](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/39232816-7733-4412-bea0-71cfa20d2076)
+
+เป็นการ์ดที่มีความสามารถเรียกอุกกาบาตลงมาจากฟ้าทำดาเมจทั้งสนามแก่ศัตรูจำนวนมากและกับตัวเองเล็กน้อย
+### Knight
+**Shield Card**
+
+![Shield_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/7c37cf5a-e9f8-4afb-a522-21867642a686)
+
+![shield](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/52b8ecd1-1b65-4bf7-a7c9-954e7db62e95)
+
+เป็นการ์ดที่มีความสามารถในการโยนโล่ใส่ศัตรูและทำการสตันศัตรูเป็นเวลา 3 วินาที
+
+**BigChonk Card**
+
+![Big_sword_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/6b763c5a-3e46-4c75-95ab-244e4ee0d848)
+
+
+
+
+
