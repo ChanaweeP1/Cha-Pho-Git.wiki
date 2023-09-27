@@ -129,45 +129,45 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 
 เป็นการ์ดที่มีความสามารถในการทำให้ Rogue เป็นอมตะเป็นระยะเวลา 5 วินาที
 
-### Gun
+### Gun 🔫
 
 ![its_a_gun_2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/f290dabd-8ec2-42eb-a262-421a99582900)
 
 เป็นการ์ดที่จะยิงปืนออกไป โดยมีกระสุนแค่นัดเดียว หากโดนศัตรูจะทำให้ศัตรูตายในทันที
 
-## Effect Cards
+## Effect Cards ✨
 
-### **HP Potion Card**
+### **HP Potion Card** ❤️
 เป็นเอฟเฟคเพิ่มเลือดให้กับผู้ที่เก็บได้
 
-### **Mana Potion Card**
+### **Mana Potion Card** 🔮
 เป็นเอฟเฟคเพิ่มมานาให้กับผู้ที่เก็บได้ (เฉพาะ Wizard)
 
-### **Slow Card**
+### **Slow Card** 🐢
 เป็นเอฟเฟคที่ทำให้ผู้เก็บเดินได้ช้าลง 4 วินาที
 
-### **Big Size Card**
+### **Big Size Card** ◽
 เป็นเอฟเฟคที่ทำให้ผู้เก็บมีขนาดใหญ่ขึ้น 5 วินาที
 
-### **Small Size Card**
+### **Small Size Card** ▫️
 เป็นเอฟเฟคที่ทำให้ผู้เก็บมีขนาดเล็กลงขึ้น 5 วินาที
 
-### **Invert Control Card**
+### **Invert Control Card** ⏪
 เป็นเอฟเฟคที่ทำให้ผู้เก็บเดินในทิศตรงข้าม 5 วินาที
 
-### **Poison Card**
+### **Poison Card** ☠️
 เป็นเอฟเฟคที่ทำให้ผู้เก็บติดพิษที่ลดเลือดอย่างต่อเนื่องเป็นเวลาหนึ่ง
 
-### **Damage Boost Card**
+### **Damage Boost Card** ⚔️
 เป็นเอฟเฟคที่ทำให้ผู้เก็บทำดาเมจเพิ่มขึ้นเป็น 2 เท่าเป็นเวลา 5 วินาที
 
-## Play Game
+## Play Game 🎮
 
 https://scratch.mit.edu/projects/886778459/
 
 https://turbowarp.org/886778459
 
-## Machine Learning in Games
+## Machine Learning in Games 🤖
 
 เนื่องจากเกมของพวกเรามีความซับซ้อนสูงมากๆ พวกเราจึงใช้เกมอื่นในการทดสอบและใช้ Machine Learning ในการเล่นเกมแทน
 
