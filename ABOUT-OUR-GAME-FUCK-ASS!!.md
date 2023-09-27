@@ -17,7 +17,7 @@
 
 **นายกรรชัย คุ้มดี 660610739 CPE 66** Main-Programmer🖥️ & Sub-Designer✏️
 
-PICS
+![](https://cdn.discordapp.com/attachments/648868177987502093/1156601604917694526/Screenshot202023-09-2720214009.png?ex=651590af&is=65143f2f&hm=506125e511a01cd22c920dd4c4a817a02cbb89b663cd1fdf9d49338eec5cdf0c&)
 
 **นายชิตพันธ์ พะหงษา 660610747 CPE 66** Main-Programmer🖥️ & Sub-Tester🎮
 
