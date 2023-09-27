@@ -7,15 +7,15 @@
 
 ![IMG_0732](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/5c7b2c75-c9ca-4e17-9f45-88948417ee95)
 
-**นายชนวีร์ ปินทะยา 660610744 CPE 66** Main-Manager & Sub-Tester
+**นายชนวีร์ ปินทะยา 660610744 CPE 66** Main-Manager👨🏻‍💼 & Sub-Tester🎮
 
 ![20210101_171746](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/87f4bf1e-6399-4d65-9cfe-1128f1b13143)
 
-**นายชยางกูร จันทร์จารุพงศ์ 660610745 CPE 66** Main-Designer & Sub-Tester
+**นายชยางกูร จันทร์จารุพงศ์ 660610745 CPE 66** Main-Designer✏️ & Sub-Tester🎮
 
 ![](https://cdn.discordapp.com/attachments/648868177987502093/1156489844051157022/Untitled_design.png?ex=65152899&is=6513d719&hm=682117ff63b94f63ef8c2cdf59fefe5c94f680d087cbcc21cbd6b881ec89e623&)
 
-**นายกรรชัย คุ้มดี 660610739 CPE 66** Main-Programmer & Sub-Designer
+**นายกรรชัย คุ้มดี 660610739 CPE 66** Main-Programmer🖥️ & Sub-Designer✏️
 
 ## Story
 Totally Accurate Medieval Duel เป็นเกมที่มีคอนเซ็ปเกี่ยวกับการต่อสู้กันในยุด Medieval โดยมีเนื้อเรื่องของเกมเป็นการต่อสู้ของสามกลุ่มคือกลุ่มของอัศวินนักดาบ นักธนู และนักเวทย์ โดยเมื่อแต่ละกลุ่มมาเจอกันจะมีการต่อสู้กัน เพื่อชิงชัยว่ากลุ่มของใครเพี้ยวกว่า
