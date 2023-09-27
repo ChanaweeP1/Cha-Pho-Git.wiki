@@ -7,15 +7,15 @@
 
 ![](https://cdn.discordapp.com/attachments/648868177987502093/1156487663927443476/IMG_0732.png?ex=65152691&is=6513d511&hm=12fba51bb5044550cc08ee0202782a173451e416f01a2328976c43d62bfced58&)
 
-**นายชนวีร์ ปินทะยา 660610744 CPE 66** Main-Manager & Sub-Tester
+### **นายชนวีร์ ปินทะยา 660610744 CPE 66** Main-Manager & Sub-Tester
 
 ![](https://cdn.discordapp.com/attachments/648868177987502093/1156511980992073748/20210101_171746.jpg?ex=65153d37&is=6513ebb7&hm=a419efe4aaba21c9954e8e868aa37dfea672dae482a562d929261bf7cc265db6&)
 
-**นายชยางกูร จันทร์จารุพงศ์ 660610745 CPE 66** Main-Designer & Sub-Tester
+### **นายชยางกูร จันทร์จารุพงศ์ 660610745 CPE 66** Main-Designer & Sub-Tester
 
 ![](https://cdn.discordapp.com/attachments/648868177987502093/1156489844051157022/Untitled_design.png?ex=65152899&is=6513d719&hm=682117ff63b94f63ef8c2cdf59fefe5c94f680d087cbcc21cbd6b881ec89e623&)
 
-**นายกรรชัย คุ้มดี 660610739 CPE 66** Main-Programmer & Sub-Designer
+### **นายกรรชัย คุ้มดี 660610739 CPE 66** Main-Programmer & Sub-Designer
 
 ## Story
 Totally Accurate Medieval Duel เป็นเกมที่มีคอนเซ็ปเกี่ยวกับการต่อสู้กันในยุด Medieval โดยมีเนื้อเรื่องของเกมเป็นการต่อสู้ของสามกลุ่มคือกลุ่มของอัศวินนักดาบ นักธนู และนักเวทย์ โดยเมื่อแต่ละกลุ่มมาเจอกันจะมีการต่อสู้กัน เพื่อชิงชัยว่ากลุ่มของใครเพี้ยวกว่า
