@@ -28,6 +28,8 @@ Knight เป็นคลาสเดียวที่มีการโจม�
 
 ![](https://cdn.discordapp.com/attachments/648868177987502093/1156498679008595968/knight.gif?ex=651530d3&is=6513df53&hm=6ded18dbbe6b29546d88c3121c5e6fa3707d6535e5db14aec3e0fffc5e36c0b7&)
 
+### ROUGE
+Rouge เป็นคลาสที่มีความโดดเด่นในด้านการเคลื่อนที่ การโจมตี 
 
 
 
