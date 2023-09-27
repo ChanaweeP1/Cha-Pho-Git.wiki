@@ -9,7 +9,7 @@
 
 **นายชนวีร์ ปินทะยา 660610744 CPE 66** Main-Manager & Sub-Tester
 
-![](https://cdn.discordapp.com/attachments/648868177987502093/1156511980992073748/20210101_171746.jpg?ex=65153d37&is=6513ebb7&hm=a419efe4aaba21c9954e8e868aa37dfea672dae482a562d929261bf7cc265db6&)
+![20210101_171746](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/87f4bf1e-6399-4d65-9cfe-1128f1b13143)
 
 **นายชยางกูร จันทร์จารุพงศ์ 660610745 CPE 66** Main-Designer & Sub-Tester
 
