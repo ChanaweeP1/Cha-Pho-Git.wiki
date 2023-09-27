@@ -1,5 +1,10 @@
 # Welcome to the Cha-Pho-Git wiki!
 
+## Members
+**นายกรรชัย คุ้มดี 660610739 CPE 66** Main Programmer & Sub-Designer
+https://cdn.discordapp.com/attachments/648868177987502093/1156489844051157022/Untitled_design.png?ex=65152899&is=6513d719&hm=682117ff63b94f63ef8c2cdf59fefe5c94f680d087cbcc21cbd6b881ec89e623&
+นาย
+
 ## Totally Accurate Medieval Duel 
    เป็นเกมมุมมอง Bird Eyes View ที่จะแบ่งผู้เล่นสองคนเพื่อเลือกตัวละครที่ตัวเองชอบมาเพื่อต่อสู้กันเพื่อวัดความสามารถกับเพื่อนของคุณ โดยจะมีคลาสให้เลือกทั้งหมด 3 คลาสด้วยกันคือ Knight, Mage และ Rogue โดยแต่ละคลาสจะมาพร้อมความสามารถและค่าสถานะที่แตกต่างกันไป เพื่อให้เกิดความหลากหลายในการเล่นจะสามารถเลือกด่านเพื่อเล่นได้ 3 ด่าน
 
