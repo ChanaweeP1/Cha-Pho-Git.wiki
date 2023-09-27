@@ -1,0 +1,2 @@
+Welcome to the Cha-Pho-Git wiki!
+![](https://cdn.discordapp.com/attachments/648868177987502093/1156487895159422976/meteor2.gif?ex=651526c8&is=6513d548&hm=3f41666e3671b0a276a298e839d7864f4ec2542584f15eba88855fdfa7cad90c&)
