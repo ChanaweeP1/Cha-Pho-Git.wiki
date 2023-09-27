@@ -93,7 +93,47 @@ Rouge เป็นคลาสที่มีความโดดเด่น�
 
 ![Big_sword_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/6b763c5a-3e46-4c75-95ab-244e4ee0d848)
 
+![BigChonk2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/2a72a71d-9ac1-42ea-a373-d641e2a0db97)
 
+เป็นการ์ดที่มีความสามารถในการขยายการโจมตีของดาบให้มีระยะที่ไกลมากขึ้น
+
+**Berserk Card**
+
+![Burst_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/d450a117-dd83-4226-b7d5-a2b3c26641e2)
+
+![Berserk](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/137a1388-2031-47da-ab8d-c0843a0bc361)
+
+เป็นการ์ดที่มีความสามารถในการเพิ่มความเร็ว และดาเมจการโจมตีของ Knight เป็นเวลา 5 วินาที
+### Rogue
+**Unlimited Arrows Card**
+
+![Infinity_arrow_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/33fa0ca5-c2ce-4716-b3c9-fa2a0594bb5e)
+
+![unlimited](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/3e9a87af-2d8b-4d3c-9183-0fe649240af8)
+
+เป็นการ์ดที่มีความสามารถในการเติมลูกธนู และทำให้ลูกธนูมีจำนวนไม่จำกัดเป็นเวลา 5 วินาที
+
+**Multi Arrows Card**
+
+![Multi_Arrow_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/b0c48689-d6dc-4a1b-9486-e2c3f35503d5)
+
+![MultiArrows](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/7bb75f82-2645-4d9f-bd6a-d1fca6e1f4ea)
+
+เป็นการ์ดที่มีความสามารถในการเพิ่มลูกธนูที่ยิงออกไปและทำดาเมจเท่ากับลูกธนูปกติ
+
+**Full Sense Card**
+
+![Fullsense_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/1152291e-b44e-4688-a161-04c33c36ddfd)
+
+![fullsense](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/90c6cfbf-e5ef-4523-8418-cdba8ea8b907)
+
+เป็นการ์ดที่มีความสามารถในการทำให้ Rogue เป็นอมตะเป็นระยะเวลา 5 วินาที
+
+### Gun
+
+![its_a_gun_2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/f290dabd-8ec2-42eb-a262-421a99582900)
+
+เป็นการ์ดที่จะยิงปืนออกไป โดยมีกระสุนแค่นัดเดียว หากโดนศัตรูจะทำให้ศัตรูตายในทันที
 
 
 
