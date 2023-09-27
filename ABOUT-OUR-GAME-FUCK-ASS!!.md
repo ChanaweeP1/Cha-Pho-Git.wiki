@@ -1,8 +1,10 @@
 # Welcome to the Cha-Pho-Git wiki!
 
 ## Members
+
+![](https://cdn.discordapp.com/attachments/648868177987502093/1156489844051157022/Untitled_design.png?ex=65152899&is=6513d719&hm=682117ff63b94f63ef8c2cdf59fefe5c94f680d087cbcc21cbd6b881ec89e623&)
 **นายกรรชัย คุ้มดี 660610739 CPE 66** Main Programmer & Sub-Designer
-https://cdn.discordapp.com/attachments/648868177987502093/1156489844051157022/Untitled_design.png?ex=65152899&is=6513d719&hm=682117ff63b94f63ef8c2cdf59fefe5c94f680d087cbcc21cbd6b881ec89e623&
+
 นาย
 
 ## Totally Accurate Medieval Duel 
