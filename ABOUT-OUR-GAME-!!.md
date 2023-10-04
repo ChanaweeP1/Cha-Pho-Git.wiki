@@ -78,7 +78,7 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 
 ![Ice_spell_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/b12c85cc-f004-4870-9aaa-0b5f2e9796df)
 
-![freeze (1)](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/fe7ecc4b-7ce6-4842-8405-315801007c27)
+![freeze2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/75c63f79-8ad0-40a1-ae3a-e59dbf8d2472)
 
 เป็นการ์ดที่มีความสามารถในการแช่แข็งศัตรูไม่ให้เคลื่อนที่ได้เป็นเวลา 4 วินาที
 
@@ -86,7 +86,7 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 
 ![Fire_spell_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/3734702c-74aa-422c-96b2-9c7036e4558b)
 
-![fire](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/9a019019-5058-4b4a-95ab-501a30510856)
+![fire2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/7cb06fe0-6866-4804-a4e4-c3780a761883)
 
 เป็นการ์ดที่มีความสามารถในการร่ายเวทไฟใส่ศัตรู หากโดนจะทำดาเมจเผาไหม้ต่อเนื่องใส่ศัตรู
 
@@ -94,7 +94,7 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 
 ![Meteor_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/7af218a1-0305-4e2d-a590-1ca84614e60c)
 
-![meteor](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/39232816-7733-4412-bea0-71cfa20d2076)
+![meteor2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/e5cf0b3e-5201-4f74-88e4-6bd59bd88448)
 
 เป็นการ์ดที่มีความสามารถเรียกอุกกาบาตลงมาจากฟ้าทำดาเมจทั้งสนามแก่ศัตรูจำนวนมากและกับตัวเองเล็กน้อย
 ### Knight
@@ -102,7 +102,7 @@ Rogue เป็นคลาสที่มีความโดดเด่น�
 
 ![Shield_Card](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/7c37cf5a-e9f8-4afb-a522-21867642a686)
 
-![shield](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/52b8ecd1-1b65-4bf7-a7c9-954e7db62e95)
+![shield2](https://github.com/ChanaweeP1/Cha-Pho-Git/assets/88589797/24e48bde-a0bc-40b8-95d7-741ffde35239)
 
 เป็นการ์ดที่มีความสามารถในการโยนโล่ใส่ศัตรูและทำการสตันศัตรูเป็นเวลา 3 วินาที
 
